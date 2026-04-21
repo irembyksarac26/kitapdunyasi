@@ -3,9 +3,16 @@
  * @description Mobil ve tablet breakpoint'leri.
  */
 
+/* Global Responsive Tweaks */
+@media (max-width: 1200px) {
+  .container {
+    padding: 0 1rem;
+  }
+}
+
 /* Tablet (max-width: 1024px) */
 @media (max-width: 1024px) {
-  .book-grid { grid-template-columns: repeat(2, 1fr); }
+  .book-grid { grid-template-columns: repeat(3, 1fr); }
   .stats-grid { grid-template-columns: repeat(2, 1fr); }
   .admin-secondary-grid { grid-template-columns: 1fr; }
   .authors-grid, .publishers-grid { grid-template-columns: repeat(3, 1fr); }
@@ -14,7 +21,10 @@
 /* Mobile (max-width: 768px) */
 @media (max-width: 768px) {
   .header-top { flex-direction: column; gap: 1rem; }
-  .search-container { order: 3; max-width: 100%; }
+  .search-container { order: 3; max-width: 100%; width: 100%; }
+  .header-icons { width: 100%; justify-content: space-around; }
+  
+  .book-grid { grid-template-columns: repeat(2, 1fr); }
   
   .detail-main { grid-template-columns: 1fr; gap: 2rem; }
   .detail-cover { max-width: 200px; margin: 0 auto; }
@@ -24,6 +34,28 @@
   
   .customers-grid { grid-template-columns: 1fr; }
   .authors-grid, .publishers-grid { grid-template-columns: repeat(2, 1fr); }
+
+  /* Admin Crud Table Responsiveness */
+  .admin-table-container {
+    margin: 0 -1rem;
+    border-radius: 0;
+    border-left: none;
+    border-right: none;
+  }
+
+  .admin-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .admin-search-box {
+    max-width: 100%;
+  }
+
+  .admin-tabs {
+    padding: 0 1rem;
+    margin: 0 -1.5rem 1.5rem -1.5rem;
+  }
 }
 
 /* Small Mobile (max-width: 640px) */
@@ -33,8 +65,31 @@
   .order-header { flex-direction: column; gap: 0.5rem; }
   
   .logo h1 { font-size: 1.2rem; }
-  .header-bottom ul { gap: 1rem; font-size: 0.85rem; }
+  .header-bottom ul { 
+    gap: 0.75rem; 
+    font-size: 0.75rem; 
+    padding: 0 1rem;
+  }
 
   .customer-card { flex-direction: column; align-items: center; text-align: center; }
   .trace-path { justify-content: center; }
+
+  .hero-banner {
+    padding: 1.5rem;
+  }
+  
+  .hero-title {
+    font-size: 1.5rem;
+  }
+}
+
+/* Extra tight screens */
+@media (max-width: 400px) {
+  .header-icons .icon-label {
+    display: none;
+  }
+  
+  .header-icons {
+    gap: 0.5rem;
+  }
 }

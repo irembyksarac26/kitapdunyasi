@@ -43,9 +43,9 @@ export const renderAdminCrud = (container, onLogout, onExportData, onResetData) 
   container.appendChild(mainWrapper);
 
   // Top header with logout/export
-  const topBar = el('div', { className: 'admin-top-bar', style: { display: 'flex', justifyContent: 'space-between', marginBottom: '1rem' } },
-    el('h1', { style: { margin: 0, fontSize: '1.5rem' } }, 'KitapDünyası Yönetim Paneli'),
-    el('div', { style: { display: 'flex', gap: '10px' } },
+  const topBar = el('div', { className: 'admin-top-bar' },
+    el('h1', { className: 'admin-top-title' }, 'KitapDünyası Yönetim Paneli'),
+    el('div', { className: 'admin-top-btns' },
       el('button', { className: 'btn btn-secondary', onClick: onResetData }, '🔄 Verileri Sıfırla'),
       el('button', { className: 'btn btn-secondary', onClick: onExportData }, '📥 Veriyi İndir (JSON)'),
       el('button', { className: 'btn btn-danger', onClick: onLogout }, 'Çıkış Yap')
