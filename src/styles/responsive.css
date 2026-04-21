@@ -1,0 +1,40 @@
+/**
+ * @file responsive.css
+ * @description Mobil ve tablet breakpoint'leri.
+ */
+
+/* Tablet (max-width: 1024px) */
+@media (max-width: 1024px) {
+  .book-grid { grid-template-columns: repeat(2, 1fr); }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .admin-secondary-grid { grid-template-columns: 1fr; }
+  .authors-grid, .publishers-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Mobile (max-width: 768px) */
+@media (max-width: 768px) {
+  .header-top { flex-direction: column; gap: 1rem; }
+  .search-container { order: 3; max-width: 100%; }
+  
+  .detail-main { grid-template-columns: 1fr; gap: 2rem; }
+  .detail-cover { max-width: 200px; margin: 0 auto; }
+  
+  .cart-container { grid-template-columns: 1fr; }
+  .cart-summary { position: static; margin-top: 1rem; }
+  
+  .customers-grid { grid-template-columns: 1fr; }
+  .authors-grid, .publishers-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Small Mobile (max-width: 640px) */
+@media (max-width: 640px) {
+  .book-grid { grid-template-columns: 1fr; }
+  .stats-grid { grid-template-columns: 1fr; }
+  .order-header { flex-direction: column; gap: 0.5rem; }
+  
+  .logo h1 { font-size: 1.2rem; }
+  .header-bottom ul { gap: 1rem; font-size: 0.85rem; }
+
+  .customer-card { flex-direction: column; align-items: center; text-align: center; }
+  .trace-path { justify-content: center; }
+}

@@ -1,0 +1,111 @@
+/**
+ * @file cart.css
+ * @description Sepet sayfası stilleri.
+ */
+
+.cart-page {
+  margin-top: 2rem;
+}
+
+.cart-container {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 2rem;
+  align-items: start;
+}
+
+.cart-items {
+  background-color: var(--bg-white);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: var(--card-shadow);
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.cart-item:last-child { border-bottom: none; }
+
+.cart-item-info {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.cart-item-emoji {
+  font-size: 3rem;
+  background: var(--bg-cream);
+  width: 80px; height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius);
+}
+
+.cart-item-actions {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.qty-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border: 1px solid var(--border);
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius);
+}
+
+.qty-controls button {
+  background: none; border: none;
+  font-size: 1.2rem; cursor: pointer;
+  color: var(--primary);
+  font-weight: bold;
+}
+
+.cart-item-price { font-weight: 700; width: 100px; text-align: right; }
+
+.remove-btn {
+  background: none; border: none; 
+  cursor: pointer; font-size: 1.2rem;
+  opacity: 0.5; transition: opacity 0.2s;
+}
+
+.remove-btn:hover { opacity: 1; }
+
+.cart-summary {
+  background-color: var(--bg-white);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: var(--card-shadow);
+  position: sticky;
+  top: 100px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 1rem 0;
+}
+
+.summary-row.total {
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: var(--primary);
+}
+
+.free-shipping { color: #10b981; font-weight: bold; }
+
+.cart-empty {
+  text-align: center;
+  padding: 5rem;
+  background: var(--bg-white);
+  border-radius: var(--radius);
+  margin-top: 2rem;
+}

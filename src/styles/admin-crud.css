@@ -1,0 +1,161 @@
+/**
+ * @file admin-crud.css
+ * @description Admin CRUD sayfaları için özel stiller.
+ */
+
+.admin-crud-container {
+  padding: 1.5rem;
+  background: var(--bg-white);
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  min-height: 80vh;
+}
+
+/* Tab Bar */
+.admin-tabs {
+  display: flex;
+  gap: 0.5rem;
+  border-bottom: 2px solid var(--border);
+  margin-bottom: 1.5rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+.admin-tab {
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  border-radius: 8px 8px 0 0;
+  transition: all 0.2s;
+  color: var(--text-muted);
+}
+
+.admin-tab:hover {
+  background: var(--bg-cream);
+  color: var(--primary-hover);
+}
+
+.admin-tab.active {
+  background: var(--primary);
+  color: white;
+}
+
+/* Actions Row */
+.admin-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  gap: 1rem;
+}
+
+.admin-search-box {
+  flex: 1;
+  max-width: 400px;
+  position: relative;
+}
+
+.admin-search-box input {
+  width: 100%;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+}
+
+/* Table Style */
+.admin-table-container {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.admin-table th {
+  background: #f8fafc;
+  padding: 1rem;
+  text-align: left;
+  font-weight: 700;
+  color: var(--text-dark);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.admin-table td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.admin-table tr:nth-child(even) {
+  background: #fdfdfd;
+}
+
+.admin-table tr:hover {
+  background: #f1f5f9;
+}
+
+/* Highlight Animations */
+@keyframes highlight-green {
+  from { background-color: #f0fdf4; }
+  to { background-color: transparent; }
+}
+
+@keyframes highlight-turquoise {
+  from { background-color: #ecfeff; }
+  to { background-color: transparent; }
+}
+
+@keyframes fade-out-red {
+  from { background-color: #fee2e2; transform: translateX(0); opacity: 1; }
+  to { background-color: #fee2e2; transform: translateX(20px); opacity: 0; }
+}
+
+.row-new { animation: highlight-green 2s forwards; }
+.row-updated { animation: highlight-turquoise 2s forwards; }
+.row-deleting { animation: fade-out-red 0.5s forwards; }
+
+/* Status Badges */
+.status-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.status-prep { background: #ecfeff; color: #0891b2; }
+.status-shipping { background: #f0fdf4; color: #10b981; }
+.status-delivered { background: #dcfce7; color: #166534; }
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  padding: 1rem;
+}
+
+.pagination-btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--border);
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.pagination-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
